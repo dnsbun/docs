@@ -34,9 +34,9 @@ settings with the following values:
 | Password | Your DNSbun password |
 
 Some clients have separate server and path fields, while others require the
-path and parameter placeholders in a single field. See the
-[router guides](router-guides/index.md) for the exact fields supported by your
-device.
+path and parameter placeholders in a single field. See
+[Updating DNSbun](client-setup/index.md) for generic DynDNS settings and
+device-specific instructions.
 
 Existing clients configured with `all.dnsomatic.com` do not need to change
 that value. DNSbun treats it as an alias for `all.dnsbun.com`.

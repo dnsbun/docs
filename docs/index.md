@@ -1,7 +1,3 @@
----
-icon: lucide/rabbit
----
-
 # DNSbun documentation
 
 !!! info "DNSbun is under construction"
@@ -56,7 +52,7 @@ more. See the [full list of supported providers](supported-providers.md).
     DNSbun does not host your DNS zone. It connects your DDNS client to the DNS
     providers that remain authoritative for your domains.
 
-## Configure your router
+## Set up DNSbun updates
 
-Device-specific instructions are available in the [router guides](router-guides/index.md),
-starting with [UniFi gateways](router-guides/unifi.md).
+See [Updating DNSbun](client-setup/index.md) for generic DynDNS settings
+and instructions for [UniFi routers](client-setup/routers/unifi.md).

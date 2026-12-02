@@ -5,10 +5,10 @@ The source for DNSbun's documentation site, built with
 
 ## Local development
 
-Preview the site with a pinned Zensical release:
+Preview the site on port 8000, listening on all IPv4 interfaces:
 
 ```sh
-uvx --from zensical==0.0.62 zensical serve
+just run
 ```
 
 Build the static site:

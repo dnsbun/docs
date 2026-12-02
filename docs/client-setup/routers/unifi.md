@@ -2,7 +2,7 @@
 icon: simple/ubiquiti
 ---
 
-# UniFi
+# Configure Dynamic DNS on UniFi
 
 UniFi gateways use Inadyn as their dynamic DNS client. The UniFi form combines
 the update server, path, and Inadyn placeholders into its **Server** field.
