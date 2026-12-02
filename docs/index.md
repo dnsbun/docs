@@ -54,5 +54,5 @@ more. See the [full list of supported providers](supported-providers.md).
 
 ## Set up DNSbun updates
 
-See [Updating DNSbun](client-setup/index.md) for generic DynDNS settings
-and instructions for [UniFi routers](client-setup/routers/unifi.md).
+See [Updating DNSbun](client-setup/index.md) for UniFi, OPNsense, and Synology
+setup guides.

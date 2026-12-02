@@ -1,7 +1,3 @@
----
-icon: lucide/network
----
-
 # Supported providers
 
 DNSbun supports the DNS providers available through

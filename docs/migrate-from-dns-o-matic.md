@@ -1,7 +1,3 @@
----
-icon: lucide/arrow-right-left
----
-
 # Migrate from DNS-O-Matic
 
 DNSbun is compatible with the DNS-O-Matic update API. Clients that already
@@ -35,8 +31,7 @@ settings with the following values:
 
 Some clients have separate server and path fields, while others require the
 path and parameter placeholders in a single field. See
-[Updating DNSbun](client-setup/index.md) for generic DynDNS settings and
-device-specific instructions.
+[Updating DNSbun](client-setup/index.md) for device-specific instructions.
 
 Existing clients configured with `all.dnsomatic.com` do not need to change
 that value. DNSbun treats it as an alias for `all.dnsbun.com`.

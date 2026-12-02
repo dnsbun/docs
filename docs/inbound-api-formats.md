@@ -1,7 +1,3 @@
----
-icon: lucide/arrow-down-to-line
----
-
 # Inbound API formats
 
 An inbound API format defines how a router, firewall, NAS, or DDNS client sends

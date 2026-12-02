@@ -30,6 +30,7 @@ nav = [
   { "Destinations" = [
     { "Supported providers" = "supported-providers.md" },
   ] },
+  { "Contributing" = "contributing.md" },
 ]
 
 [project.plugins.redirects.redirect_maps]
